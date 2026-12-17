@@ -5,13 +5,13 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/((?!api/|assets/|favicon|althea-mark\\.svg$).*)",
+      "source": "/((?!api/|assets/|favicon|althea-symbol\\.svg$).*)",
       "destination": "/index.html"
     }
   ],
   "headers": [
     {
-      "source": "/althea-mark.svg",
+      "source": "/althea-symbol.svg",
       "headers": [
         {
           "key": "Content-Type",
