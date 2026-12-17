@@ -416,7 +416,7 @@ function App() {
       <div className={`lesson-shell ${theme === 'dark' ? 'theme-dark' : ''}`}>
         <header className="lesson-topbar">
           <button className="lesson-back" onClick={() => setLessonOpen(false)}><House size={17} /> Salir de la lección</button>
-          <div className="lesson-brand"><img src="/althea-mark.svg" alt="" /> Althea</div>
+          <div className="lesson-brand"><img src="/althea-symbol.svg" alt="" /> Althea</div>
           <span className="lesson-level-tag">PREESCOLAR</span>
         </header>
         <main className="lesson-main">
@@ -434,7 +434,7 @@ function App() {
     <div className={`app-shell ${theme === 'dark' ? 'theme-dark' : ''} ${workspaceMode === 'teacher' ? 'teacher-mode' : ''}`}>
       <aside className={`sidebar ${menuOpen ? 'sidebar-open' : ''}`}>
         <div className="brand">
-          <img className="brand-mark-image" src="/althea-mark.svg" alt="" aria-hidden="true" />
+          <img className="brand-mark-image" src="/althea-symbol.svg" alt="" aria-hidden="true" />
           <div><strong>Althea</strong><small>Aprende a tu ritmo</small></div>
           <button className="mobile-close icon-button" onClick={() => setMenuOpen(false)} aria-label="Cerrar menú"><X size={19} /></button>
         </div>
